@@ -26,7 +26,7 @@
 
 Попробуйте приложение прямо сейчас:
 
-🔗 ****
+🔗 **https://titanicapp-c4twvcuimrtgdjqrqqtmrd.streamlit.app/**
 
 ---
 
