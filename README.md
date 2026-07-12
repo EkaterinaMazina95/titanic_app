@@ -2,20 +2,11 @@
 
 ### 🌊 Морской прогноз: предсказание выживаемости пассажиров Титаника
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://titanic-app-ekaterinamazina95.streamlit.app)
-[![Python](https://img.shields.io/badge/Python-3.10-blue.svg)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/EkaterinaMazina95/titanic_app.svg)](https://github.com/EkaterinaMazina95/titanic_app/stargazers)
-
----
-
 ## 📖 О проекте
 
 Добро пожаловать на борт! 🚢
 
 Это веб-приложение использует **машинное обучение** для предсказания выживаемости пассажиров Титаника на основе их личных данных. Проект создан с использованием **Streamlit** и модели **Random Forest Classifier**.
-
-> *"Женщины и дети вперед!"* — это не просто фраза, а исторический фактор, который мы учитываем в наших прогнозах.
 
 ### ✨ Ключевые особенности
 
